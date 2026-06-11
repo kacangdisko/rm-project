@@ -320,7 +320,7 @@ Runtime dependencies are in [`requirements.txt`](requirements.txt); test tooling
 If you use this code or framing, please cite the project:
 
 ```bibtex
-@misc{hafiz2026medmnist_representations,
+@misc{rmproject2026,
   title        = {A Classifier-Controlled Study of Richer Visual Representations for MedMNIST Classification},
   author       = {Hafiz, Alif Akbar and Anargya, Dzaky Rizha and Salim, Randy and Jabar, Bakti Amirul and Halim, Rico},
   year         = {2026},
